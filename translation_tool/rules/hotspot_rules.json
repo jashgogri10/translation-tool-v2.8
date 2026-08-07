@@ -1,0 +1,61 @@
+{
+  "name": "Hotspot",
+  "version": "1.0",
+  "detection_strategy": "spanish_tab",
+  "spanish_section_marker": "Spanish Translation",
+  "spanish_section_marker_shade": null,
+  "fields": {
+    "Asset Title": {
+      "mode": "value_only",
+      "multiline": false
+    },
+    "Blurb Title": {
+      "mode": "value_only",
+      "multiline": false
+    },
+    "Blurb Description": {
+      "mode": "value_only",
+      "multiline": true
+    }
+  },
+  "ignore_fields": [
+    "Asset ID",
+    "Asset Code",
+    "Asset Tags",
+    "Alt / ARIA",
+    "Blurb ID",
+    "Position",
+    "Pin Location"
+  ],
+  "ignore_markers": [
+    "Text Style - Callout",
+    "Text Style - Body Text (Paragraph)",
+    "Text Style - Bulleted List",
+    "Text Style - Body Text",
+    "Text Style - Content Heading",
+    "HOTSPOT",
+    "BLURB"
+  ],
+  "ignore_styles": [
+    "hyperlink",
+    "Hyperlink"
+  ],
+  "ignore_colors": [
+    "0000FF",
+    "4472C4",
+    "2E75B6"
+  ],
+  "ignore_value_patterns": [
+    "^N/A$",
+    "^TK$"
+  ],
+  "multiline_fields": [
+    "Blurb Description"
+  ],
+  "highlight_color": "yellow",
+  "structural_rules": {
+    "highlight_orphan_paragraphs_in_green_cells": false,
+    "skip_empty_paragraphs": true,
+    "ignore_bracket_prefixed_lines": true
+  }
+}

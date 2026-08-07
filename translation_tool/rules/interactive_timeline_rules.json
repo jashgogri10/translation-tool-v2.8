@@ -1,0 +1,44 @@
+{
+  "name": "Interactive Timeline",
+  "version": "1.0",
+  "detection_strategy": "spanish_tab",
+  "spanish_section_marker": "FINALIZED AND READY FOR DESIGN",
+  "spanish_section_marker_shade": "999999",
+
+  "fields": {
+    "Asset Title":         { "mode": "value_only", "multiline": false },
+    "Date":                { "mode": "value_only", "multiline": false },
+    "Event Title":         { "mode": "value_only", "multiline": false },
+    "Event Description":   { "mode": "value_only", "multiline": true  },
+    "Image Caption":       { "mode": "value_only", "multiline": true  }
+  },
+
+  "ignore_fields": [
+    "EVENT 01 Asset ID", "EVENT 02 Asset ID", "EVENT 03 Asset ID",
+    "EVENT 04 Asset ID", "EVENT 05 Asset ID", "EVENT 06 Asset ID",
+    "EVENT 07 Asset ID", "EVENT 08 Asset ID", "EVENT 09 Asset ID",
+    "EVENT 10 Asset ID", "Background Asset ID",
+    "AD Image Suggestion", "Selected Image",
+    "Image Research", "Notes"
+  ],
+
+  "ignore_markers": [
+    "BACKGROUND", "EVENT 01", "EVENT 02", "EVENT 03", "EVENT 04",
+    "EVENT 05", "EVENT 06", "EVENT 07", "EVENT 08", "EVENT 09", "EVENT 10",
+    "FINALIZED AND READY FOR DESIGN", "Image Research"
+  ],
+
+  "ignore_styles": ["hyperlink", "Hyperlink"],
+  "ignore_colors": ["0000FF", "4472C4", "2E75B6"],
+  "ignore_value_patterns": ["^N/A$", "^TK$", "^\\[.*\\]$"],
+
+  "multiline_fields": ["Event Description", "Image Caption"],
+
+  "highlight_color": "yellow",
+
+  "structural_rules": {
+    "highlight_orphan_paragraphs_in_green_cells": false,
+    "skip_empty_paragraphs": true,
+    "ignore_bracket_prefixed_lines": true
+  }
+}

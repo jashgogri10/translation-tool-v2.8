@@ -1,0 +1,418 @@
+{
+  "name": "V2 Chapter Manuscript",
+  "version": "1.2",
+  "detection_strategy": "green_cells",
+  "green_shades": [
+    "D9EAD3",
+    "D8E4BC",
+    "C6E0B4",
+    "92D050",
+    "00B050",
+    "E2F0D9",
+    "A9D18E"
+  ],
+  "fields": {
+    "Section Title": {
+      "mode": "value_only",
+      "multiline": false
+    },
+    "Subsection Title": {
+      "mode": "value_only",
+      "multiline": false
+    },
+    "Tab Title": {
+      "mode": "value_only",
+      "multiline": false
+    },
+    "Asset Title": {
+      "mode": "value_only",
+      "multiline": false
+    },
+    "Library Blurb": {
+      "mode": "value_only",
+      "multiline": true
+    },
+    "Pull Quote": {
+      "mode": "value_only",
+      "multiline": true
+    },
+    "Hero Caption": {
+      "mode": "value_only",
+      "multiline": true
+    },
+    "Caption": {
+      "mode": "value_only",
+      "multiline": true
+    },
+    "Question / Prompt": {
+      "mode": "value_only",
+      "multiline": true
+    },
+    "Answers": {
+      "mode": "value_only",
+      "multiline": true
+    },
+    "Explanations": {
+      "mode": "value_only",
+      "multiline": true
+    },
+    "Footnotes": {
+      "mode": "value_only",
+      "multiline": true
+    },
+    "Definition (Footnote field)": {
+      "mode": "value_only",
+      "multiline": true
+    },
+    "Term": {
+      "mode": "value_only",
+      "multiline": false
+    },
+    "Title": {
+      "mode": "value_only",
+      "multiline": false
+    },
+    "Name / Title": {
+      "mode": "value_only",
+      "multiline": false
+    },
+    "Author": {
+      "mode": "value_only",
+      "multiline": false
+    },
+    "Date": {
+      "mode": "value_only",
+      "multiline": false
+    },
+    "Genre": {
+      "mode": "value_only",
+      "multiline": false
+    },
+    "Director": {
+      "mode": "value_only",
+      "multiline": false
+    },
+    "Creator": {
+      "mode": "value_only",
+      "multiline": false
+    },
+    "Participants": {
+      "mode": "value_only",
+      "multiline": false
+    },
+    "Compelling Question": {
+      "mode": "value_only",
+      "multiline": true
+    },
+    "Directions": {
+      "mode": "value_only",
+      "multiline": true
+    },
+    "Student Instructions": {
+      "mode": "value_only",
+      "multiline": true
+    },
+    "Interactive Instructions": {
+      "mode": "value_only",
+      "multiline": true
+    },
+    "Sample Answer": {
+      "mode": "value_only",
+      "multiline": true
+    },
+    "Think": {
+      "mode": "value_only",
+      "multiline": true
+    },
+    "Body text": {
+      "mode": "value_only",
+      "multiline": true
+    },
+    "Body Text": {
+      "mode": "value_only",
+      "multiline": true
+    },
+    "Rubric": {
+      "mode": "value_only",
+      "multiline": true
+    },
+    "Rubric Title": {
+      "mode": "value_only",
+      "multiline": false
+    },
+    "Point 1": {
+      "mode": "value_only",
+      "multiline": true
+    },
+    "Point 2": {
+      "mode": "value_only",
+      "multiline": true
+    },
+    "Point 3": {
+      "mode": "value_only",
+      "multiline": true
+    },
+    "Point 4": {
+      "mode": "value_only",
+      "multiline": true
+    },
+    "Point 5": {
+      "mode": "value_only",
+      "multiline": true
+    },
+    "Point 6": {
+      "mode": "value_only",
+      "multiline": true
+    },
+    "Point 7": {
+      "mode": "value_only",
+      "multiline": true
+    },
+    "Point 8": {
+      "mode": "value_only",
+      "multiline": true
+    },
+    "Point 9": {
+      "mode": "value_only",
+      "multiline": true
+    },
+    "Point 10": {
+      "mode": "value_only",
+      "multiline": true
+    },
+    "Name / Title (attached narrative term)": {
+      "mode": "value_only",
+      "multiline": false
+    },
+    "Display Header (header for the pop-up info)": {
+      "mode": "value_only",
+      "multiline": false
+    },
+    "Title / Note [DCM: for AD reference only; don't ingest]": {
+      "mode": "value_only",
+      "multiline": false
+    },
+    "Title / Note": {
+      "mode": "value_only",
+      "multiline": false
+    },
+    "Column 1 Header": {
+      "mode": "value_only",
+      "multiline": false
+    },
+    "Column 2 Header": {
+      "mode": "value_only",
+      "multiline": false
+    },
+    "Column 3 Header": {
+      "mode": "value_only",
+      "multiline": false
+    },
+    "Column 1 Heading": {
+      "mode": "value_only",
+      "multiline": false
+    },
+    "Column 2 Heading": {
+      "mode": "value_only",
+      "multiline": false
+    },
+    "Column 3 Heading": {
+      "mode": "value_only",
+      "multiline": false
+    },
+    "Skill Model": {
+      "mode": "value_only",
+      "multiline": false
+    }
+  },
+  "ignore_fields": [
+    "Page ID",
+    "Asset Type",
+    "Asset ID",
+    "Asset Code",
+    "Asset Tags",
+    "Asset Subtitle",
+    "Thumbnail Image Code",
+    "Tab View?",
+    "Tab Number/Total",
+    "Hero Image?",
+    "Hero Asset Code (previous hero image or request only)",
+    "Hero Alt / ARIA (DCM",
+    "Hero Alt (DCM",
+    "Alt / ARIA",
+    "Alt / ARIA (DCM",
+    "Content Vocabulary",
+    "Academic Vocabulary",
+    "Section Vocabulary",
+    "SE Attributes",
+    "TE Attributes",
+    "Block ID",
+    "Block Variant",
+    "Interactive?",
+    "Interactive Type",
+    "Allow Annotations?",
+    "Allow Multiple Selection?",
+    "Allow Submission?",
+    "Standalone?",
+    "Frameless?",
+    "Subject",
+    "Course Code",
+    "Course Title",
+    "Unit",
+    "Chapter",
+    "Asset Code / Video File",
+    "Asset Code / Audio File",
+    "Caption Position",
+    "Caption [DCM",
+    "Lines",
+    "Number",
+    "Maximum Points",
+    "Scoring Mode",
+    "Score 0",
+    "Score 1",
+    "Score 2",
+    "Score 3",
+    "Score 4",
+    "Standards",
+    "Proficiencies",
+    "EHM01 Standards",
+    "Practice / Application Standards",
+    "Closed Captions",
+    "Video Type",
+    "Toggle On",
+    "DCM",
+    "TE [DCM",
+    "Answer Key [DCM",
+    "Variant",
+    "Backdrop Image Asset Code",
+    "Poster Image",
+    "Number of Phrases",
+    "Scale Range",
+    "Group all items together?",
+    "Allow students to add or remove rows?",
+    "Override default maximum point value?",
+    "Attached to Interactive?",
+    "Audio Description",
+    "Content Placement",
+    "Definition ID",
+    "Subsections",
+    "Answer Items",
+    "Item 1 Label",
+    "Item 10 Label",
+    "Rubric Title",
+    "All or Nothing?",
+    "Discussion Question",
+    "Discussion Questions",
+    "Chapter Question Connection",
+    "Explainer Video",
+    "Flipbook",
+    "Hotspot",
+    "Library Item",
+    "Evaluating Details",
+    "Scaffolding and Differentiation",
+    "Model evaluating details",
+    "Observation",
+    "Inference",
+    "Example",
+    "Content Type"
+  ],
+  "ignore_markers": [
+    "SPANISH CHAPTER",
+    "NEW SECTION",
+    "NEW PAGE",
+    "BLOCK",
+    "Text Style - Body Text",
+    "Text Style - Numbered List",
+    "Text Style - Simple List",
+    "Text Style - Content Heading",
+    "Text Style - Sub-heading",
+    "Text Style - Block Quote",
+    "Display Text Style - Credit",
+    "Text Style - Source Header",
+    "Text Style - Standalone Question",
+    "Interactive - Multiple Choice",
+    "Interactive - Activity",
+    "Interactive - Map",
+    "Interactive - Flipbook",
+    "Interactive - Hotspot",
+    "Interactive - Word Cloud",
+    "Interactive - Ranking",
+    "Interactive - Linear Scale",
+    "Interactive - Poll",
+    "Interactive - Table",
+    "Interactive - Checklist",
+    "SPANISH TRANSLATION",
+    "[Spanish Narrative Text]",
+    "[Spanish Sidebar Text]",
+    "[Spanish Caption]",
+    "[Spanish Heading]",
+    "Interactive - Image",
+    "Interactive - Point of Interest",
+    "Interactive - Table (Traveling Graphic Organizer)",
+    "Text Style - Body Text (Paragraph)",
+    "Text Style - Credit",
+    "Text Style - Source Title",
+    "Text Style - Body Text (Unordered List)",
+    "Text Style - Numbered List (Lettered)",
+    "Interactive - Evaluation/Ranking",
+    "Interactive - Video",
+    "Interactive - Animator (Interactive Map)",
+    "Interactive - Essay (Short Answer)",
+    "Interactive - Number Crunch",
+    "Interactive - Chart",
+    "Interactive - Graphic Organizer",
+    "Interactive - Group and Sort",
+    "Interactive - Audio",
+    "Interactive - Chart Completion (Drag/Drop and Writing)",
+    "Interactive - Chart Completion (Drag/Drop)",
+    "Interactive - Chart Completion (Writing)",
+    "Text Style - Unordered List",
+    "Text Style - Body Text (Unordered)",
+    "Text Style - Ordered List"
+  ],
+  "ignore_value_patterns": [
+    "^N/A$",
+    "^TK$",
+    "^Yes$",
+    "^No$"
+  ],
+  "ignore_styles": [
+    "hyperlink",
+    "Hyperlink"
+  ],
+  "ignore_colors": [
+    "0000FF",
+    "4472C4",
+    "2E75B6",
+    "1396AE"
+  ],
+  "multiline_fields": [
+    "Library Blurb",
+    "Pull Quote",
+    "Hero Caption",
+    "Caption",
+    "Question / Prompt",
+    "Answers",
+    "Explanations",
+    "Footnotes",
+    "Definition (Footnote field)",
+    "Compelling Question",
+    "Directions",
+    "Student Instructions",
+    "Interactive Instructions",
+    "Sample Answer",
+    "Think",
+    "Body text",
+    "Body Text",
+    "Rubric"
+  ],
+  "highlight_color": "cyan",
+  "structural_rules": {
+    "traverse_nested_tables": true,
+    "reset_multiline_on_new_label": true,
+    "reset_multiline_on_ignore_marker": true,
+    "skip_empty_paragraphs": false,
+    "highlight_orphan_paragraphs_in_green_cells": true,
+    "ignore_bracket_prefixed_lines": true
+  }
+}

@@ -1,0 +1,98 @@
+=============================================================
+ HOW TO SHARE THIS TOOL WITH YOUR INTERNAL TEAM
+ Translation Target Detection Engine
+=============================================================
+
+YOU HAVE TWO OPTIONS:
+─────────────────────────────────────────────────────────────
+
+OPTION A — SMART ZIP (recommended, works right now)
+    Easiest to distribute. Team members get one ZIP.
+    First launch auto-installs everything silently.
+    Requires internet on first run only.
+
+    STEPS FOR YOU:
+    1. Share the translation_tool.zip via email, Teams,
+       SharePoint, Google Drive, or shared network folder.
+
+    STEPS FOR EACH TEAM MEMBER:
+    1. Download and extract the ZIP anywhere (Desktop is fine)
+    2. Double-click: LAUNCH.bat
+    3. Wait ~60 seconds on first run (auto-installs Python
+       and dependencies silently)
+    4. Browser opens automatically
+    5. Every future launch: just double-click LAUNCH.bat
+       (starts in ~5 seconds, no installs)
+
+    NOTE: If Windows shows a blue "Windows protected your PC"
+    warning, click "More info" → "Run anyway". This is normal
+    for unsigned internal tools.
+
+
+OPTION B — TRUE STANDALONE .EXE (zero friction for team)
+    One .exe file, nothing to install, nothing to extract.
+    Team just double-clicks TranslationTool.exe.
+    Takes ~5 minutes to build but then works forever.
+
+    STEPS FOR YOU (one time only, on YOUR Windows PC):
+    1. Extract the ZIP on your PC
+    2. Make sure Python is installed (python.org)
+    3. Double-click: BUILD_EXE_WINDOWS.bat
+    4. Wait 3-5 minutes while it builds
+    5. Find the output at: dist\TranslationTool.exe
+    6. Share ONLY that .exe file with your team
+
+    STEPS FOR EACH TEAM MEMBER:
+    1. Save TranslationTool.exe anywhere
+    2. Double-click it
+    3. Done — browser opens automatically
+
+
+─────────────────────────────────────────────────────────────
+RECOMMENDED DISTRIBUTION CHANNELS
+─────────────────────────────────────────────────────────────
+
+ SharePoint / Teams Files   ← Best for corporate environments
+ Google Drive shared folder ← Easy, everyone gets updates
+ Email attachment            ← Fine for small teams (ZIP <20MB)
+ Shared network drive        ← Run directly from \server\share\
+
+─────────────────────────────────────────────────────────────
+COMMON ISSUES & FIXES
+─────────────────────────────────────────────────────────────
+
+ "Windows protected your PC" blue screen
+    → Click "More info" → "Run anyway"
+    → This is normal for unsigned internal tools
+
+ Browser says "This site can't be reached"
+    → Wait 10 more seconds, then refresh
+    → The server may still be starting
+
+ "pip is not recognized"
+    → Python was installed without PATH
+    → Uninstall Python, reinstall, check "Add to PATH"
+
+ Tool opens but upload fails
+    → Make sure the extracted folder has write permissions
+    → Don't run from inside a ZIP file (extract first)
+
+ Antivirus blocks it
+    → Add the translation_tool folder to antivirus exclusions
+    → Or use Option B (.exe) which looks more legitimate
+
+─────────────────────────────────────────────────────────────
+UPDATING THE TOOL IN FUTURE
+─────────────────────────────────────────────────────────────
+
+ ZIP version: just send them a new ZIP. They extract and
+ replace the old folder.
+
+ EXE version: rebuild using BUILD_EXE_WINDOWS.bat and
+ send the new .exe. Team replaces their old one.
+
+ To update SOP rules only (no rebuild needed):
+ Edit the files in the rules/ folder and reshare.
+ The rules/ folder can be updated independently of the code.
+
+=============================================================

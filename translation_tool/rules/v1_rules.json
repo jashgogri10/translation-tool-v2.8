@@ -1,0 +1,7 @@
+{
+  "name": "V1 Chapter Manuscript",
+  "version": "0.1",
+  "status": "coming_soon",
+  "detection_strategy": "translation_column",
+  "notes": "V1 does not use green cell detection. Translation zones are defined by column position. Implementation pending."
+}

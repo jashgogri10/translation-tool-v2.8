@@ -1,0 +1,207 @@
+{
+  "name": "End-of-Course Projects",
+  "version": "1.0",
+  "detection_strategy": "spanish_tab",
+  "spanish_section_marker": "Spanish Translation",
+  "spanish_section_marker_shade": null,
+  "fields": {
+    "Asset Title": {
+      "mode": "value_only",
+      "multiline": false
+    },
+    "Section": {
+      "mode": "value_only",
+      "multiline": false
+    },
+    "Subsection": {
+      "mode": "value_only",
+      "multiline": false
+    },
+    "Hero Caption": {
+      "mode": "value_only",
+      "multiline": true
+    },
+    "Interactive Instructions": {
+      "mode": "value_only",
+      "multiline": true
+    },
+    "Question / Prompt": {
+      "mode": "value_only",
+      "multiline": true
+    },
+    "Question Text": {
+      "mode": "value_only",
+      "multiline": true
+    },
+    "Answers": {
+      "mode": "value_only",
+      "multiline": true
+    },
+    "Directions": {
+      "mode": "value_only",
+      "multiline": true
+    },
+    "Instructions": {
+      "mode": "value_only",
+      "multiline": true
+    },
+    "Image Caption": {
+      "mode": "value_only",
+      "multiline": true
+    },
+    "Header": {
+      "mode": "value_only",
+      "multiline": false
+    },
+    "Tab 1": {
+      "mode": "value_only",
+      "multiline": false
+    },
+    "Tab 2": {
+      "mode": "value_only",
+      "multiline": false
+    },
+    "Tab 3": {
+      "mode": "value_only",
+      "multiline": false
+    },
+    "Sample Answer": {
+      "mode": "value_only",
+      "multiline": true
+    },
+    "Answer": {
+      "mode": "value_only",
+      "multiline": true
+    },
+    "Context": {
+      "mode": "value_only",
+      "multiline": true
+    },
+    "Source Introduction": {
+      "mode": "value_only",
+      "multiline": true
+    },
+    "Source": {
+      "mode": "value_only",
+      "multiline": true
+    },
+    "Cloze Question Text": {
+      "mode": "value_only",
+      "multiline": true
+    },
+    "Option Text": {
+      "mode": "value_only",
+      "multiline": true
+    },
+    "Explanation": {
+      "mode": "value_only",
+      "multiline": true
+    },
+    "Explanations": {
+      "mode": "value_only",
+      "multiline": true
+    }
+  },
+  "table_translate_all_cells": true,
+  "ignore_fields": [
+    "Question ID",
+    "Question Type",
+    "Tags",
+    "Objective #",
+    "Objective Text",
+    "Packages",
+    "Source Title",
+    "Standard(s)",
+    "Content Vocab",
+    "DOK",
+    "Points",
+    "Partial Score",
+    "Partial",
+    "Scoring",
+    "Rubric",
+    "Section Label",
+    "Assessment ID",
+    "Title",
+    "Author(s)",
+    "Date",
+    "Lexile",
+    "Allow Students to See",
+    "Display Scoring Information",
+    "Time Limit",
+    "Minutes",
+    "Show Students Time",
+    "Dropdown Menu",
+    "Use each option only once",
+    "Grading items",
+    "Top score",
+    "Score 4",
+    "Score 3",
+    "Score 2",
+    "Score 1",
+    "Score 0",
+    "Standards",
+    "Content Vocabulary",
+    "Skill",
+    "Form",
+    "Description",
+    "Allow Submission?",
+    "Tab View?"
+  ],
+  "ignore_markers": [
+    "Text Style - Callout",
+    "Text Style - Block Quote Display",
+    "Text Style - Credit",
+    "Text Style - Content Header",
+    "Text Style - Body Text (Paragraph)",
+    "Text Style - Standalone Question",
+    "Text Style - Bulleted List",
+    "Text Style - Ordered Cards",
+    "Text Style - Body Text",
+    "Text Style - Numbered List",
+    "Text Style - Content Heading",
+    "Text Style - Sub-heading",
+    "Text Style - Source Header"
+  ],
+  "ignore_styles": [
+    "hyperlink",
+    "Hyperlink"
+  ],
+  "ignore_colors": [
+    "0000FF",
+    "4472C4",
+    "2E75B6"
+  ],
+  "ignore_value_patterns": [
+    "^N/A$",
+    "^TK$",
+    "^Y$",
+    "^N$",
+    "^\\[.*\\]$"
+  ],
+  "multiline_fields": [
+    "Hero Caption",
+    "Interactive Instructions",
+    "Question / Prompt",
+    "Question Text",
+    "Answers",
+    "Directions",
+    "Instructions",
+    "Image Caption",
+    "Sample Answer",
+    "Answer",
+    "Context",
+    "Source Introduction",
+    "Source",
+    "Cloze Question Text",
+    "Option Text",
+    "Explanation",
+    "Explanations"
+  ],
+  "highlight_color": "yellow",
+  "structural_rules": {
+    "highlight_orphan_paragraphs_in_green_cells": false,
+    "skip_empty_paragraphs": true,
+    "ignore_bracket_prefixed_lines": true,
+    "translate_all_table_cells_in_spanish_section": true
+  }
+}

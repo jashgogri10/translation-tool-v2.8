@@ -1,0 +1,55 @@
+{
+  "name": "Unit Intro/Wrapup",
+  "version": "1.0",
+  "detection_strategy": "green_cells",
+  "green_shades": ["D9EAD3","D8E4BC","C6E0B4","92D050","00B050","E2F0D9","A9D18E"],
+
+  "fields": {
+    "Asset Title":                  { "mode": "value_only", "multiline": false },
+    "Asset Subtitle (Unit Intro Only)": { "mode": "value_only", "multiline": false },
+    "Asset Subtitle (Unit Wrap Only)":  { "mode": "value_only", "multiline": false },
+    "Asset Subtitle":               { "mode": "value_only", "multiline": false },
+    "Section":                      { "mode": "value_only", "multiline": false },
+    "Subsection":                   { "mode": "value_only", "multiline": false },
+    "Hero Caption":                 { "mode": "value_only", "multiline": true  },
+    "Body Text":                    { "mode": "value_only", "multiline": true  },
+    "Media Caption":                { "mode": "value_only", "multiline": true  },
+    "Interactive Instructions":     { "mode": "value_only", "multiline": true  },
+    "Question / Prompt":            { "mode": "value_only", "multiline": true  },
+    "Image Caption":                { "mode": "value_only", "multiline": true  },
+    "Header":                       { "mode": "value_only", "multiline": false }
+  },
+
+  "ignore_fields": [
+    "Page ID", "Asset ID", "Asset Type", "Asset Code", "Asset Tags",
+    "Tab View?", "Hero Image?", "SE Attributes", "TE Attributes",
+    "Content Vocabulary", "Academic Vocabulary",
+    "Allow Annotations?", "Standalone?", "Frameless?",
+    "Interactive?", "Interactive Type"
+  ],
+
+  "ignore_markers": [
+    "Text Style - Callout", "Text Style - Body Text (Paragraph)",
+    "Text Style - Standalone Question", "Text Style - Bulleted List",
+    "Text Style - Body Text", "Text Style - Content Heading",
+    "Text Style - Block Quote", "SPANISH CHAPTER", "NEW SECTION", "NEW PAGE"
+  ],
+
+  "ignore_styles": ["hyperlink", "Hyperlink"],
+  "ignore_colors": ["0000FF", "4472C4", "2E75B6"],
+  "ignore_value_patterns": ["^N/A$", "^TK$", "^Yes$", "^No$"],
+
+  "multiline_fields": [
+    "Hero Caption", "Body Text", "Media Caption",
+    "Interactive Instructions", "Question / Prompt", "Image Caption"
+  ],
+
+  "highlight_color": "yellow",
+
+  "structural_rules": {
+    "traverse_nested_tables": true,
+    "highlight_orphan_paragraphs_in_green_cells": true,
+    "reset_multiline_on_ignore_marker": true,
+    "ignore_bracket_prefixed_lines": true
+  }
+}

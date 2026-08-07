@@ -1,0 +1,7 @@
+{
+  "name": "Echo",
+  "version": "0.1",
+  "status": "coming_soon",
+  "detection_strategy": "custom_translation_regions",
+  "notes": "Echo SOP implementation pending."
+}
